@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Buku Rehabilitasi Fokus</title>
+
+<style>
+body {
+  font-family: Georgia, serif;
+    background: linear-gradient(180deg, #fdfcfb, #f3f3f3);
+      margin: 0;
+        padding: 40px;
+          color: #222;
+          }
+          .container {
+            max-width: 900px;
+              margin: auto;
+              }
+              .level {
+                background: #ffffff;
+                  border-radius: 18px;
+                    padding: 32px;
+                      margin-bottom: 32px;
+                        box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+                          display: none;
+                          }
+                          .level.active {
+                            display: block;
+                            }
+                            h1, h2 {
+                              text-align: center;
+                              }
+                              .game {
+                                margin-top: 24px;
+                                  padding: 20px;
+                                    background: #fafafa;
+                                      border-radius: 12px;
+                                        border: 1px dashed #bbb;
+                                        }
+                                        button {
+                                          background: #111;
+                                            color: white;
+                                              border: none;
+                                                padding: 14px 26px;
+                                                  border-radius: 14px;
+                                                    cursor: pointer;
+                                                      font-size: 16px;
+                                                      }
+                                                      .reward {
+                                                        margin-top: 20px;
+                                                          padding: 16px;
+                                                            background: #eef6ff;
+                                                              border-left: 5px solid #005eff;
+                                                                border-radius: 10px;
+                                                                }
+                                                                </style>
+
+                                                                <script>
+                                                                let currentLevel = 1;
+                                                                function completeLevel(level) {
+                                                                  document.getElementById("reward"+level).style.display = "block";
+                                                                    document.getElementById("btn"+level).disabled = true;
+                                                                      currentLevel++;
+                                                                        if (document.getElementById("level"+currentLevel)) {
+                                                                            document.getElementById("level"+currentLevel).classList.add("active");
+                                                                              }
+                                                                              }
+                                                                              </script>
+                                                                              </head>
+
+                                                                              <body>
+                                                                              <div class="container">
+
+                                                                              <h1>BUKU REHABILITASI FOKUS</h1>
+                                                                              <p style="text-align:center;"><i>Perjalanan Level-Based Mengatasi Otak Popcorn</i></p>
+
+                                                                              <hr>
+
+                                                                              <div class="level active" id="level1">
+                                                                              <h2>Level 1 — Kesadaran Atensi</h2>
+                                                                              <p>
+                                                                              Fokus tidak hilang, melainkan jarang disadari. Pada tahap awal ini, pembaca diajak
+                                                                              memahami bahwa perhatian dapat diamati dan diarahkan secara sadar.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Awakening Mode</b></p>
+                                                                              <p>
+                                                                              Duduk tenang 3–5 menit sambil membaca atau mengamati napas. Setiap pikiran yang
+                                                                              melompat hanya disadari, lalu dilepas.
+                                                                              </p>
+                                                                              <button id="btn1" onclick="completeLevel(1)">Selesaikan Level 1</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward1" style="display:none;">🏆 Insight Point & Focus Bar Aktif</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level2">
+                                                                              <h2>Level 2 — Menjinakkan Impuls Instan</h2>
+                                                                              <p>
+                                                                              Impuls instan berasal dari dorongan dopamin. Fokus melemah bukan karena ketidakmampuan,
+                                                                              melainkan karena terlalu cepat bereaksi.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Delay Challenge</b></p>
+                                                                              <p>
+                                                                              Saat muncul dorongan berpindah, tunda respons selama 10–30 detik sambil tetap fokus.
+                                                                              </p>
+                                                                              <button id="btn2" onclick="completeLevel(2)">Selesaikan Level 2</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward2" style="display:none;">🏆 Impulse Meter & Delay Bonus</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level3">
+                                                                              <h2>Level 3 — Stabilitas Fokus Dasar</h2>
+                                                                              <p>
+                                                                              Fokus tidak harus sempurna. Stabilitas terbentuk dari kemampuan kembali tanpa
+                                                                              frustrasi.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Focus Anchor</b></p>
+                                                                              <p>
+                                                                              Fokus 7–10 menit nonstop. Jika terputus, ulangi tanpa penalti.
+                                                                              </p>
+                                                                              <button id="btn3" onclick="completeLevel(3)">Selesaikan Level 3</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward3" style="display:none;">🏆 Stability Token</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level4">
+                                                                              <h2>Level 4 — Daya Tahan Perhatian</h2>
+                                                                              <p>
+                                                                              Kebosanan bukan musuh fokus, melainkan gerbang menuju kedalaman perhatian.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Endurance Run</b></p>
+                                                                              <p>
+                                                                              Pertahankan fokus 15 menit pada satu aktivitas.
+                                                                              </p>
+                                                                              <button id="btn4" onclick="completeLevel(4)">Selesaikan Level 4</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward4" style="display:none;">🏆 Endurance Badge</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level5">
+                                                                              <h2>Level 5 — Struktur dan Konsistensi</h2>
+                                                                              <p>
+                                                                              Fokus yang kuat membutuhkan struktur. Urutan yang jelas meringankan beban kognitif.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Focus Builder</b></p>
+                                                                              <p>
+                                                                              Selesaikan tiga tugas fokus secara berurutan tanpa melompat.
+                                                                              </p>
+                                                                              <button id="btn5" onclick="completeLevel(5)">Selesaikan Level 5</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward5" style="display:none;">🏆 Consistency Point</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level6">
+                                                                              <h2>Level 6 — Fokus dalam Tekanan Ringan</h2>
+                                                                              <p>
+                                                                              Tekanan ringan melatih ketenangan dan ketahanan fokus.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Cognitive Pressure Zone</b></p>
+                                                                              <p>
+                                                                              Selesaikan tugas dengan batas waktu tanpa panik.
+                                                                              </p>
+                                                                              <button id="btn6" onclick="completeLevel(6)">Selesaikan Level 6</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward6" style="display:none;">🏆 Resilience Meter</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level7">
+                                                                              <h2>Level 7 — Pengendalian Distraksi Internal</h2>
+                                                                              <p>
+                                                                              Gangguan terbesar berasal dari dalam pikiran sendiri.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Mind Drift Control</b></p>
+                                                                              <p>
+                                                                              Amati pikiran yang muncul, lepaskan, lalu kembali fokus.
+                                                                              </p>
+                                                                              <button id="btn7" onclick="completeLevel(7)">Selesaikan Level 7</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward7" style="display:none;">🏆 Self-Regulation Point</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level8">
+                                                                              <h2>Level 8 — Pendalaman Pikiran</h2>
+                                                                              <p>
+                                                                              Berpikir mendalam menuntut keberanian untuk tinggal lebih lama pada satu ide.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Deep Focus Dive</b></p>
+                                                                              <p>
+                                                                              Fokus 30 menit pada satu ide tanpa target instan.
+                                                                              </p>
+                                                                              <button id="btn8" onclick="completeLevel(8)">Selesaikan Level 8</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward8" style="display:none;">🏆 Deep Focus Badge</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level9">
+                                                                              <h2>Level 9 — Regulasi Diri Penuh</h2>
+                                                                              <p>
+                                                                              Fokus kini sepenuhnya berada di bawah kendali diri sendiri.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Self-Mastery Arena</b></p>
+                                                                              <p>
+                                                                              Atur sendiri durasi dan ritme fokus.
+                                                                              </p>
+                                                                              <button id="btn9" onclick="completeLevel(9)">Selesaikan Level 9</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward9" style="display:none;">🏆 Mastery Status</div>
+                                                                              </div>
+
+                                                                              <div class="level" id="level10">
+                                                                              <h2>Level 10 — Kemandirian Kognitif</h2>
+                                                                              <p>
+                                                                              Fokus bukan lagi latihan, melainkan bagian dari identitas diri.
+                                                                              </p>
+                                                                              <div class="game">
+                                                                              <p><b>Game: Final Focus Trial</b></p>
+                                                                              <p>
+                                                                              Pertahankan fokus dalam aktivitas nyata tanpa indikator bantuan.
+                                                                              </p>
+                                                                              <button id="btn10" onclick="completeLevel(10)">Selesaikan Perjalanan</button>
+                                                                              </div>
+                                                                              <div class="reward" id="reward10" style="display:none;">🏆 Focus Independent & Akses APK</div>
+                                                                              </div>
+
+                                                                              </div>
+                                                                              </body>
+                                                                              </html>
+                                                                              
